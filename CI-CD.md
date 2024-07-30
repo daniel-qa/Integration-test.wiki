@@ -2,6 +2,8 @@
 
 [#](https://cloud.tencent.cn/developer/information/%E4%BD%BF%E7%94%A8param%E4%BB%8Egogs%20webhook%E8%A7%A6%E5%8F%91Jenkins-article)
 
+[#](https://ithelp.ithome.com.tw/articles/10211018)
+
 * gogs webhook
 ```
 gogs webhook：Gogs是一款轻量级的自助Git服务，webhook是一种机制，用于在代码仓库中发生特定事件时触发外部服务的通知。
