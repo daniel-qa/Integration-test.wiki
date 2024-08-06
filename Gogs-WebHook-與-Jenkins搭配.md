@@ -44,3 +44,5 @@ http://192.168.1.2:10000/daniel/GogsDemo.git
 ![](https://github.com/daniel-qa/Integration-test/blob/main/PIC/Gogs%20Webhook.png?raw=true)
 
 看到這個畫面代表建置成功
+
+![](https://github.com/daniel-qa/Integration-test/blob/main/PIC/%E5%BB%BA%E7%BD%AE%E6%88%90%E5%8A%9F%E7%95%AB%E9%9D%A2.png?raw=true)
