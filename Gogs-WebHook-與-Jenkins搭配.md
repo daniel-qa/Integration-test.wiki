@@ -78,10 +78,17 @@ EX
 http://192.168.0.244:8080/gogs-webhook/?job=MyGogs
 ```
 
-這樣代表設定成功並我來進入編輯測試一下
+這樣代表設定成功並我來進入**編輯**測試一下
 
 ![](https://github.com/daniel-qa/Integration-test/blob/main/PIC/%E6%B8%AC%E8%A9%A6webhook.png?raw=true)
 
 按測試推送
 
 ![](https://github.com/daniel-qa/Integration-test/blob/main/PIC/%E6%8C%89%E6%B8%AC%E8%A9%A6%E6%8E%A8%E9%80%81.png?raw=true)
+
+## 4.檢查Jenkins 是否真的有傳送到資料
+
+看到有 #1點進去有Gogs-ID的紀錄代表成功和Gogs做連結了
+
+![](https://github.com/daniel-qa/Integration-test/blob/main/PIC/jenkins%E6%9C%89%E6%94%B6%E5%88%B0webhook.png?raw=true)
+
