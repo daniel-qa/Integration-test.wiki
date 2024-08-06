@@ -54,3 +54,7 @@ http://192.168.1.2:10000/daniel/GogsDemo.git
 按倉庫設置
 
 ![](https://github.com/daniel-qa/Integration-test/blob/main/PIC/gogs%20%E5%80%89%E5%BA%AB%E8%A8%AD%E7%BD%AE.png?raw=true)
+
+管理Web鉤子->添加Web鉤子->Gogs
+
+![](https://github.com/daniel-qa/Integration-test/blob/main/PIC/gogs%E6%B7%BB%E5%8A%A0webhook.png?raw=true)
