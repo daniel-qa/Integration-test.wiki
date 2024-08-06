@@ -5,8 +5,6 @@
 [#](https://ithelp.ithome.com.tw/articles/10211018)
 
 
-
-
 # Gogs WebHook 與 Jenkins搭配
 
 * gogs webhook
