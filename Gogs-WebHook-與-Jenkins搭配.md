@@ -81,3 +81,7 @@ http://192.168.0.244:8080/gogs-webhook/?job=MyGogs
 這樣代表設定成功並我來進入編輯測試一下
 
 ![](https://github.com/daniel-qa/Integration-test/blob/main/PIC/%E6%B8%AC%E8%A9%A6webhook.png?raw=true)
+
+按測試推送
+
+![](https://github.com/daniel-qa/Integration-test/blob/main/PIC/%E6%8C%89%E6%B8%AC%E8%A9%A6%E6%8E%A8%E9%80%81.png?raw=true)
