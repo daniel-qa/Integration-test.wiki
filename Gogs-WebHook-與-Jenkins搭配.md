@@ -71,3 +71,9 @@ http://192.168.1.2:10000/daniel/GogsDemo.git
 | 3    | 添加Web鉤子 |                                                                      |
 
 ![](https://github.com/daniel-qa/Integration-test/blob/main/PIC/gogs%E6%B7%BB%E5%8A%A0webhook%E7%9A%84%E8%A8%AD%E5%AE%9A.png?raw=true)
+
+EX
+
+```
+http://192.168.0.244:8080/gogs-webhook/?job=MyGogs
+```
