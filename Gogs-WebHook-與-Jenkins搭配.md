@@ -50,3 +50,7 @@ http://192.168.1.2:10000/daniel/GogsDemo.git
 ## 3.在Gogs設定Webhook
 
 在Gogs裡面選擇你要與Jenkins掛勾的倉庫，這裡我以Test倉庫為例
+
+按倉庫設置
+
+![](https://github.com/daniel-qa/Integration-test/blob/main/PIC/gogs%20%E5%80%89%E5%BA%AB%E8%A8%AD%E7%BD%AE.png?raw=true)
