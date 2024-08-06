@@ -21,3 +21,14 @@ gogs webhook：Gogs是一款轻量级的自助Git服务，webhook是一种机制
 * 設定原始碼管理
 
 輸入你Git的位置->Add->Jenkins
+
+ex:
+
+```
+http://192.168.1.2:10000/daniel/GogsDemo.git
+```
+
+
+輸入Gogs帳號->Gogs密碼->Add
+
+![](https://github.com/daniel-qa/Integration-test/blob/main/PIC/%E8%BC%B8%E5%85%A5Gogs%E5%B8%B3%E5%AF%86.png?raw=true)
