@@ -4,6 +4,12 @@
 
 [#](https://ithelp.ithome.com.tw/articles/10211018)
 
+
+
+## [gogs ](https://github.com/daniel-qa/Integration-test/wiki/Gogs%E9%85%8D%E7%BD%AEjenkins%E8%87%AA%E5%8B%95%E8%A7%B8%E7%99%BC)
+
+***
+
 * gogs webhook
 ```
 gogs webhook：Gogs是一款轻量级的自助Git服务，webhook是一种机制，用于在代码仓库中发生特定事件时触发外部服务的通知。
