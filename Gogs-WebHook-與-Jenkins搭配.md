@@ -11,9 +11,9 @@ gogs webhook：Gogs是一款轻量级的自助Git服务，webhook是一种机制
 ```
 
 
-1 . 幫Jenkins安裝 Gogs Webhook 套件
+## 1 . 幫Jenkins安裝 Gogs Webhook 套件
 
-2 . 在Jenkins 建立專案
+## 2 . 在Jenkins 建立專案
 
 
 輸入專案名稱->選擇建置 Free-Style 軟體專案->OK
@@ -46,3 +46,7 @@ http://192.168.1.2:10000/daniel/GogsDemo.git
 看到這個畫面代表建置成功
 
 ![](https://github.com/daniel-qa/Integration-test/blob/main/PIC/%E5%BB%BA%E7%BD%AE%E6%88%90%E5%8A%9F%E7%95%AB%E9%9D%A2.png?raw=true)
+
+## 3.在Gogs設定Webhook
+
+在Gogs裡面選擇你要與Jenkins掛勾的倉庫，這裡我以Test倉庫為例
