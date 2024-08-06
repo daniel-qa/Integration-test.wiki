@@ -42,3 +42,5 @@ http://192.168.1.2:10000/daniel/GogsDemo.git
 看到有Gogs Webhook代表你套件有安裝成功然後按儲存
 
 ![](https://github.com/daniel-qa/Integration-test/blob/main/PIC/Gogs%20Webhook.png?raw=true)
+
+看到這個畫面代表建置成功
