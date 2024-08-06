@@ -6,9 +6,7 @@
 
 
 
-## [Gogs配置jenkins自動觸發](https://github.com/daniel-qa/Integration-test/wiki/Gogs%E9%85%8D%E7%BD%AEjenkins%E8%87%AA%E5%8B%95%E8%A7%B8%E7%99%BC)
 
-***
 
 * gogs webhook
 ```
@@ -18,3 +16,10 @@ gogs webhook：Gogs是一款轻量级的自助Git服务，webhook是一种机制
 ```
 
 * 幫Jenkins安裝 Gogs Webhook 套件
+
+
+***
+
+* 進階
+
+ [Gogs配置jenkins自動觸發](https://github.com/daniel-qa/Integration-test/wiki/Gogs%E9%85%8D%E7%BD%AEjenkins%E8%87%AA%E5%8B%95%E8%A7%B8%E7%99%BC)
