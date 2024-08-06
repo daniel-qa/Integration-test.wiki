@@ -17,3 +17,7 @@ gogs webhook：Gogs是一款轻量级的自助Git服务，webhook是一种机制
 
 
 輸入專案名稱->選擇建置 Free-Style 軟體專案->OK
+
+* 設定原始碼管理
+
+輸入你Git的位置->Add->Jenkins
