@@ -2,6 +2,8 @@
 
 [#](https://ithelp.ithome.com.tw/articles/10211018)
 
+* Gogs WebHook 功能說明
+
 ```
 Gogs WebHook的功能是，只要一觸發功能，就可以把你Git資料傳到你的Jenkins裡面，
 他只幫你觸發執行Jenkins建置，記得要設定你的原始碼管理，才能真正的把Gogs原始碼pull下來。
