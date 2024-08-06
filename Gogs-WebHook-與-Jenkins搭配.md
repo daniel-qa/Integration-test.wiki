@@ -58,3 +58,14 @@ http://192.168.1.2:10000/daniel/GogsDemo.git
 管理Web鉤子->添加Web鉤子->Gogs
 
 ![](https://github.com/daniel-qa/Integration-test/blob/main/PIC/gogs%E6%B7%BB%E5%8A%A0webhook.png?raw=true)
+
+
+設定Webhook內容
+
+在裡面你可以選擇你想要觸發事件的方法
+
+| 項次 | 欄位名稱   | 設定格式                                                             |
+|------|------------|----------------------------------------------------------------------|
+| 1    | 推送地址   | `http(s)://<你的Jenkins地址>/gogs-webhook/?job=<你的Jenkins專案名>`   |
+| 2    | 密鑰文本   | 你Jenkins專案設定的密碼                                               |
+| 3    | 添加Web鉤子 |                                                                      |
