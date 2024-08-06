@@ -1,3 +1,17 @@
 # Gogs WebHook 與 Jenkins搭配
 
 [#](https://ithelp.ithome.com.tw/articles/10211018)
+
+* gogs webhook
+
+```
+gogs webhook：Gogs是一款轻量级的自助Git服务，webhook是一种机制，用于在代码仓库中发生特定事件时触发外部服务的通知。
+通过配置gogs webhook，可以在代码仓库中的某些事件（例如代码推送、分支创建等）发生时，向Jenkins发送HTTP请求，
+从而触发Jenkins的构建任务。
+```
+
+
+1 . 幫Jenkins安裝 Gogs Webhook 套件
+
+2 . 2.在Jenkins 建立專案
+
