@@ -1,0 +1,1 @@
+# Gogs配置jenkins自動觸發
