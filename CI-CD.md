@@ -15,7 +15,9 @@ gogs webhook：Gogs是一款轻量级的自助Git服务，webhook是一种机制
 从而触发Jenkins的构建任务。
 ```
 
-* 幫Jenkins安裝 Gogs Webhook 套件
+1 . 幫Jenkins安裝 Gogs Webhook 套件
+
+2 . 2.在Jenkins 建立專案
 
 
 ***
