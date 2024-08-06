@@ -36,3 +36,9 @@ http://192.168.1.2:10000/daniel/GogsDemo.git
 輸入Gogs帳號->Gogs密碼->Add
 
 ![](https://github.com/daniel-qa/Integration-test/blob/main/PIC/%E8%BC%B8%E5%85%A5Gogs%E5%B8%B3%E5%AF%86.png?raw=true)
+
+檢查是否有成功
+
+看到有Gogs Webhook代表你套件有安裝成功然後按儲存
+
+![](https://github.com/daniel-qa/Integration-test/blob/main/PIC/Gogs%20Webhook.png?raw=true)
