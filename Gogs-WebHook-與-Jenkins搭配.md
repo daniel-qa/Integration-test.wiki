@@ -92,3 +92,4 @@ http://192.168.0.244:8080/gogs-webhook/?job=MyGogs
 
 ![](https://github.com/daniel-qa/Integration-test/blob/main/PIC/jenkins%E6%9C%89%E6%94%B6%E5%88%B0webhook.png?raw=true)
 
+![](https://github.com/daniel-qa/Integration-test/blob/main/PIC/jenkins%E6%9C%89%E6%94%B6%E5%88%B0webhook-%E5%BB%BA%E7%BD%AE%E6%88%90%E5%8A%9F.png?raw=true)
