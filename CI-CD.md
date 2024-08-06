@@ -6,7 +6,7 @@
 
 
 
-## [gogs ](https://github.com/daniel-qa/Integration-test/wiki/Gogs%E9%85%8D%E7%BD%AEjenkins%E8%87%AA%E5%8B%95%E8%A7%B8%E7%99%BC)
+## [Gogs配置jenkins自動觸發](https://github.com/daniel-qa/Integration-test/wiki/Gogs%E9%85%8D%E7%BD%AEjenkins%E8%87%AA%E5%8B%95%E8%A7%B8%E7%99%BC)
 
 ***
 
